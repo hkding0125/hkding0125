@@ -2,7 +2,7 @@
 
 Undergraduate researcher working on **underactuated robotic grippers**, **mechanism design**, and **aerial manipulation**.
 
-I am an X Scholar in the joint training program between Tsinghua University and Shenzhen X-Institute, currently visiting State Key Laboratory of Mechanical System and Vibration at Shanghai Jiao Tong University.
+I am an X Scholar in the joint training program between Tsinghua University and Shenzhen X-Institute, currently visiting [State Key Laboratory of Mechanical System and Vibration](https://msv.sjtu.edu.cn/) at Shanghai Jiao Tong University.
 
 #### Research interests
 
